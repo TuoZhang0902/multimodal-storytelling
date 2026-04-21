@@ -1,0 +1,31 @@
+# Secrets
+secrets/
+
+# Models (too large)
+comfyui/models/**/*.safetensors
+comfyui/models/**/*.gguf
+comfyui/models/**/put_*
+
+# ComfyUI output
+comfyui/output/
+
+# Python
+__pycache__/
+*.pyc
+*.log
+
+# Docker
+.env
+
+# Data
+image_data/*.db
+
+# ComfyUI (separate repo, too large)
+comfyui/
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
